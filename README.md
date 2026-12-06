@@ -1,35 +1,84 @@
-![MasterHead](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/54b6c068097599.5b50bca476b9b.gif)
-<h1 align="center">Hi 👋, I'm Pial</h1>
-<h3 align="center">An aspiring Data Analyst and Analytics Engineer passionate about turning data into actionable insights.</h3>
 
-<img align="right" alt="Data Analysis" width="400" src="https://miro.medium.com/v2/resize:fit:702/1*Ra02AqsQlC0KV229EvM98g.png">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=tanvir-taushif&label=Profile%20views&color=0e75b6&style=flat" alt="tanvir-taushif" /> </p>
+\<h1 align="center">Hi 👋, I'm Pial\</h1>
 
-- 🔭 I’m currently working on **building my expertise in data analysis and analytics engineering.**
+\<h3 align="center">Demand Planner | Business & Data Analytics | Forecasting | Supply Chain & Operations\</h3>
 
-- 🌱 I’m currently learning **advanced Excel, Power BI, MySQL (Snowflake), Python, and R.**
+\<p align="center">   Turning data into business decisions through analytics, forecasting, and data-driven planning. \</p>
 
-- 📫 How to reach me **tanvirpial9961@gmail.com**
+\<img align="right" alt="Data Analytics" width="380" src="[https://miro.medium.com/v2/resize\:fit:702/1\*Ra02AqsQlC0KV229EvM98g.png](https://miro.medium.com/v2/resize\:fit:702/1*Ra02AqsQlC0KV229EvM98g.png)">
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/tanvir-taushif-pial" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="tanvir-taushif-pial" height="30" width="40" /></a>
-<a href="https://fb.com/tanvir-taushif" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="tanvir-taushif" height="30" width="40" /></a>
-</p>
+\<p align="left">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=tanvir-taushif&label=Profile%20views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=tanvir-taushif\&label=Profile%20views\&color=0e75b6\&style=flat)" alt="tanvir-taushif" />
+\</p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-<a href="https://www.microsoft.com/en-us/microsoft-365/excel" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/microsoft-excel-2013.svg" alt="excel" width="40" height="40"/> </a>
-<a href="https://powerbi.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="power bi" width="40" height="40"/> </a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>
-<a href="https://www.snowflake.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Snowflake_Logo.svg/1200px-Snowflake_Logo.svg.png" alt="snowflake" width="40" height="40"/> </a>
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
-<a href="https://www.r-project.org/" target="_blank" rel="noreferrer"> <img src="https://www.r-project.org/Rlogo.png" alt="R" width="40" height="40"/> </a>
-</p>
+### 👨‍💻 About Me
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=tanvir-taushif&show_icons=true&locale=en&layout=compact" alt="tanvir-taushif" /></p>
+I'm a **Demand Planner at Cartup Ltd.**, working at the intersection of business analytics, demand forecasting, and retail operations.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tanvir-taushif&show_icons=true&locale=en" alt="tanvir-taushif" /></p>
+My work focuses on transforming business data into actionable insights that support better planning, inventory decisions, and operational efficiency.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=tanvir-taushif&" alt="tanvir-taushif" /></p>
+I have experience working across e-commerce, retail, supply chain, logistics, and inventory analytics, combining business understanding with analytical and technical capabilities.
+
+- 🔭 Currently working on **Retail Demand Planning, SKU-level Forecasting & Inventory Optimization**.
+- 📊 Interested in **Demand Forecasting, Predictive Analytics, Business Intelligence & Data Science**.
+- 🛠️ Working with **SQL, Python, Power BI, Excel & Metabase**.
+- 🎓 Lead Data Analytics Instructor at **Data Solution 360**, helping people develop practical data analytics skills.
+- 🎯 Passionate about connecting data, technology, and business strategy to solve real-world problems.
+
+### 🧠 Core Areas of Expertise
+
+- Demand Planning & Forecasting
+- Retail & E-commerce Analytics
+- Supply Chain & Inventory Management
+- Business Intelligence & Reporting
+- Predictive Analytics & Machine Learning
+- Data-Driven Decision Making
+- Logistics & Operations Analytics
+
+### 🛠️ Languages & Tools
+
+\<p align="left">
+&#x20; \<a href="[https://www.postgresql.org/](https://www.postgresql.org/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg)" alt="PostgreSQL" width="40" height="40"/>\</a>
+&#x20; \<a href="[https://www.python.org/](https://www.python.org/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg)" alt="Python" width="40" height="40"/>\</a>
+&#x20; \<a href="[https://powerbi.microsoft.com/](https://powerbi.microsoft.com/)" target="\_blank">\<img src="[https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg](https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg)" alt="Power BI" width="40" height="40"/>\</a>
+&#x20; \<a href="[https://www.microsoft.com/en-us/microsoft-365/excel](https://www.microsoft.com/en-us/microsoft-365/excel)" target="\_blank">\<img src="[https://cdn.worldvectorlogo.com/logos/microsoft-excel-2013.svg](https://cdn.worldvectorlogo.com/logos/microsoft-excel-2013.svg)" alt="Excel" width="40" height="40"/>\</a>
+&#x20; \<a href="[https://www.metabase.com/](https://www.metabase.com/)" target="\_blank">\<img src="[https://www.metabase.com/images/logo.svg](https://www.metabase.com/images/logo.svg)" alt="Metabase" width="40" height="40"/>\</a>
+&#x20; \<a href="[https://pandas.pydata.org/](https://pandas.pydata.org/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg)" alt="Pandas" width="40" height="40"/>\</a>
+&#x20; \<a href="[https://numpy.org/](https://numpy.org/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg)" alt="NumPy" width="40" height="40"/>\</a>
+&#x20; \<a href="[https://git-scm.com/](https://git-scm.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg)" alt="Git" width="40" height="40"/>\</a>
+\</p>
+
+### 🤝 Connect With Me
+
+\<p align="left">
+&#x20; \<a href="[https://linkedin.com/in/tanvir-taushif-pial](https://linkedin.com/in/tanvir-taushif-pial)" target="\_blank">
+&#x20;   \<img align="center" src="[https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg](https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg)" alt="LinkedIn" height="30" width="40"/>
+&#x20; \</a>
+&#x20; \<a href="[https://fb.com/tanvir-taushif](https://fb.com/tanvir-taushif)" target="\_blank">
+&#x20;   \<img align="center" src="[https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg](https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg)" alt="Facebook" height="30" width="40"/>
+&#x20; \</a>
+&#x20; \<a href="mailto\:tanvirpial9961\@gmail.com">
+&#x20;   \<img align="center" src="[https://cdn-icons-png.flaticon.com/512/732/732200.png](https://cdn-icons-png.flaticon.com/512/732/732200.png)" alt="Email" height="30" width="40"/>
+&#x20; \</a>
+\</p>
+
+### 📈 GitHub Statistics
+
+\<p>
+&#x20; \<img align="left" src="[https://github-readme-stats.vercel.app/api/top-langs?username=tanvir-taushif&show_icons=true&locale=en&layout=compact](https://github-readme-stats.vercel.app/api/top-langs?username=tanvir-taushif\&show_icons=true\&locale=en\&layout=compact)" alt="Top Languages"/>
+\</p>
+
+\<p>
+&#x20; \<img align="center" src="[https://github-readme-stats.vercel.app/api?username=tanvir-taushif&show_icons=true&locale=en](https://github-readme-stats.vercel.app/api?username=tanvir-taushif\&show_icons=true\&locale=en)" alt="GitHub Stats"/>
+\</p>
+
+\<p>
+&#x20; \<img align="center" src="[https://github-readme-streak-stats.herokuapp.com/?user=tanvir-taushif](https://github-readme-streak-stats.herokuapp.com/?user=tanvir-taushif)" alt="GitHub Streak"/>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>Business-focused. Data-driven. Always learning.\</i>
+\</p>
